@@ -1,35 +1,23 @@
-import React from 'react';
-
 const Education = () => {
   const educationData = [
     {
-      degree: 'M.Sc. Computer Science',
-      duration: '(2023 – 2025) (Expected)',
+      degree: 'M.Sc. Computer Science (CGPA – 7.55 / 10)',
+      duration: '2023 – 2025',
       institution: 'Department of Computer Science, Savitribai Phule Pune University, Pune.',
     },
     {
       degree: 'B.Sc. Computer Science (CGPA – 9.17 / 10)',
-      duration: '(2020 – 2023)',
+      duration: '2020 – 2023',
       institution: 'Tuljaram Chaturchand College, Baramati.',
-    },
-    {
-      degree: 'HSC (PERCENTAGE – 69.38 %)',
-      duration: '(2020)',
-      institution: 'Vidya Pratishthan’s Arts, Science and Commerce College, Baramati.',
-    },
-    {
-      degree: 'SSC (PERCENTAGE – 84.20 %)',
-      duration: '(2018)',
-      institution: 'Aleshwar Madhyamik Vidyalaya, Alegaon.',
     },
   ];
 
   return (
     <div
       id="education"
-      className="flex min-h-screen w-full flex-col items-center gap-14 bg-gradient-to-br px-4 py-16 md:px-16 md:py-24"
+      className="flex w-full flex-col items-center gap-14 bg-gradient-to-br px-4 py-16 md:px-16 md:py-24"
     >
-      <h1 className="text-4xl md:text-6xl font-semibold text-white text-center">Education</h1>
+      <h1 className="text-4xl md:text-6xl text-white text-center">Education</h1>
 
       <div className="grid w-full max-w-5xl gap-8">
         {educationData.map((edu, index) => (

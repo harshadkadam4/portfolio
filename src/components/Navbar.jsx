@@ -25,20 +25,17 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 z-10 flex w-full items-center justify-between border-b border-b-gray-700 bg-black/70 px-6 md:px-16 py-6 text-white backdrop-blur-md">
       {/* Logo */}
-      <a href="#home" className="bg-gradient-to-r from-blue-500 to-pink-500 bg-clip-text text-transparent opacity-80 text-3xl font-semibold transition-all duration-300 hover:opacity-100">
-        {/* Add logo text here if needed */}
+      <a href="#home" className="bg-gradient-to-r from-blue-500 to-pink-500 bg-clip-text text-transparent opacity-80 text-xl font-semibold transition-all duration-300 hover:opacity-100 md:text-2xl">
+        Harshad Kadam
       </a>
 
       {/* Desktop Nav Links */}
       <ul className="hidden md:flex gap-10">
-        {["home", "tech", "projects", "education", "contact"].map((section) => (
+        {["home", "experience", "tech", "projects", "education", "contact"].map((section) => (
           <a key={section} href={`#${section}`} className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100">
             <li className="capitalize">{section}</li>
           </a>
         ))}
-        <a target="_blank" href="https://drive.google.com/file/d/1lSbkOCeR3S9KYpS2JCxXMxdoo1ogKJ6h/view?usp=sharing" className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100">
-          <li>Resume</li>
-        </a>
       </ul>
 
       {/* Desktop Social Links */}
@@ -62,17 +59,11 @@ const Navbar = () => {
       {isOpen && (
         <div className="fixed right-0 top-[84px] flex h-screen w-1/2 flex-col items-start justify-start gap-10 border-l border-gray-800 bg-black/90 p-12 md:hidden">
           <ul className="flex flex-col gap-8">
-            {["home", "tech", "projects", "resume", "contact"].map((section) =>
-              section === "resume" ? (
-                <a key={section} target="_blank" href="https://drive.google.com/file/d/1lSbkOCeR3S9KYpS2JCxXMxdoo1ogKJ6h/view?usp=sharing" className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100">
-                  <li className="capitalize">Resume</li>
-                </a>
-              ) : (
-                <a key={section} href={`#${section}`} className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100">
-                  <li className="capitalize">{section}</li>
-                </a>
-              )
-            )}
+            {["home", "experience", "tech", "projects", "education", "contact"].map((section) => (
+              <a key={section} href={`#${section}`} onClick={() => setIsOpen(false)} className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100">
+                <li className="capitalize">{section}</li>
+              </a>
+            ))}
           </ul>
 
           <ul className="flex gap-5">

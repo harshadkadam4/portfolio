@@ -1,22 +1,18 @@
 const Contact = () => {
   return (
-    <div id="contact" className="flex min-h-[70vh] min-w-full items-center justify-center">
-      <div className="flex flex-col items-center justify-center gap-3 space-y-6 p-14">
-        <h1 className="text-center text-5xl md:text-7xl">
-          <span className="bg-gradient-to-r text-white bg-clip-text"> Get in touch</span>
-        </h1>
-
-        <p className="text-center text-lg font-semibold text-yellow-500">Wants to Contact. Send me email.</p>
-
-        <a href="mailto:kadamharshad00@gmail.com" className="text-nowrap rounded-lg border border-indigo-600 bg-black px-5 py-3 text-lg font-bold text-white shadow-lg shadow-indigo-700 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-600
-        ">Contact Me</a>
-          <h1>   </h1>
-          <h1>    </h1>
-          <h1>   </h1>
-          <h1>    </h1>
-          <h1>   </h1>
-          <h1>    </h1>
-          <h1>    </h1>
+    <div id="contact" className="flex min-h-[60vh] w-full items-center justify-center py-20">
+      <div className="flex flex-col items-center justify-center gap-6 px-5 text-white">
+        <h2 className="text-center text-4xl font-light md:text-6xl">Get in touch</h2>
+        <p className="text-center text-gray-300">Open to connecting about software engineering opportunities and projects.</p>
+        <a href="mailto:kadamharshad00@gmail.com" className="rounded-lg border border-blue-400 px-5 py-3 text-lg font-semibold transition-colors hover:bg-blue-400 hover:text-black">
+          kadamharshad00@gmail.com
+        </a>
+        <a href="tel:+919545823532" className="text-gray-300 transition-colors hover:text-white">+91 95458 23532</a>
+        <p className="text-gray-400">Pune, Maharashtra</p>
+        <div className="flex gap-6 pt-2">
+          <a href="https://www.linkedin.com/in/harshad-kadam-462349241/" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white">LinkedIn</a>
+          <a href="https://github.com/harshadkadam4" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white">GitHub</a>
+        </div>
       </div>
     </div>
   )

@@ -1,171 +1,43 @@
-import { 
-  BiLogoAndroid, 
-  BiLogoCss3, 
-  BiLogoFirebase, 
-  BiLogoGit, 
-  BiLogoGithub, 
-  BiLogoHtml5, 
-  BiLogoJava, 
-  BiLogoJavascript, 
-  BiLogoReact, 
-  BiLogoSpringBoot 
-} from "react-icons/bi";
-import { SiMysql } from "react-icons/si";
 import { motion } from "framer-motion";
 
 const Tech = () => {
-
-  const variants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: { opacity: 1, y: 0 }
-  };
+  const skills = [
+    { category: "Programming Languages", items: "JavaScript, TypeScript, Python, C++" },
+    { category: "Backend Development", items: "Node.js, NestJS, RESTful APIs, API Integration, Nginx" },
+    { category: "Databases & ORM", items: "PostgreSQL, MySQL, Firebase, Drizzle ORM" },
+    { category: "Cloud & DevOps", items: "AWS (EC2, Lambda, SQS, S3, ECR, CloudWatch), Docker, Docker Compose" },
+    { category: "Build Systems & WebAssembly", items: "CMake, Make, Emscripten, WebAssembly" },
+    { category: "Version Control", items: "Git, GitHub" },
+    { category: "Core Concepts", items: "Data Structures & Algorithms, DBMS, Operating Systems" },
+  ];
 
   return (
     <div id="tech" className="flex min-h-[70vh] w-full flex-col items-center justify-center gap-16 md:gap-15">
       
-      <motion.h1 
-        variants={variants}
-        initial="hidden"
-        whileInView="visible"
+      <motion.h1
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
         viewport={{ once: true }}
         className="text-4xl font-light text-white md:text-6xl"
       >
-        Technologies
+        Technical Skills
       </motion.h1>
 
-      <div className="flex flex-wrap items-center justify-center gap-10 p-5">
-
-        {/* HTML */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoHtml5 className="cursor-pointer text-[80px] text-orange-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">HTML</h1>
-        </motion.div>
-
-        {/* CSS */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoCss3 className="cursor-pointer text-[80px] text-sky-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">CSS</h1>
-        </motion.div>
-
-        {/* React */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoReact className="cursor-pointer text-[80px] text-sky-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">ReactJS</h1>
-        </motion.div>
-
-        {/* Spring Boot */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoSpringBoot className="cursor-pointer text-[80px] text-green-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">SpringBoot</h1>
-        </motion.div>
-
-        {/* Java */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoJava className="cursor-pointer text-[80px] text-red-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">Java</h1>
-        </motion.div>
-
-        {/* Android */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoAndroid className="cursor-pointer text-[80px] text-green-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">Android</h1>
-        </motion.div>
-
-        {/* Git */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoGit className="cursor-pointer text-[80px] text-white transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">Git</h1>
-        </motion.div>
-
-        {/* Github */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoGithub className="cursor-pointer text-[80px] text-orange-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">Github</h1>
-        </motion.div>
-
-        {/* Firebase */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <BiLogoFirebase className="cursor-pointer text-[80px] text-yellow-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">Firebase</h1>
-        </motion.div>
-
-        {/* MySQL */}
-        <motion.div
-          variants={variants}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="flex flex-col items-center"
-        >
-          <SiMysql className="cursor-pointer text-[80px] text-orange-500 transition-all duration-300 hover:-translate-y-5 sm:text-[100px] md:text-[120px]" />
-          <h1 className="text-white text-center">MySQL</h1>
-        </motion.div>
-
+      <div className="grid w-full max-w-5xl gap-x-12 gap-y-8 px-4 md:grid-cols-2">
+        {skills.map(({ category, items }, index) => (
+          <motion.div
+            key={category}
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: index * 0.04 }}
+            viewport={{ once: true }}
+            className="border-l-2 border-blue-400/70 pl-5"
+          >
+            <h2 className="text-lg font-semibold text-white">{category}</h2>
+            <p className="mt-2 leading-relaxed text-gray-400">{items}</p>
+          </motion.div>
+        ))}
       </div>
     </div>
   );
