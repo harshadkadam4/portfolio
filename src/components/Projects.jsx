@@ -1,29 +1,24 @@
 import { motion } from "framer-motion";
-import { FaGithub } from "react-icons/fa";
 
 const projectsData = [
   {
-    github: "https://github.com/harshadkadam4/Draw_Android_App",
     title: "QuickDraw",
-    description: "An Android drawing app with pen, eraser, adjustable colors and stroke sizes, image and editable text support, and controls to move, delete, clear, and save drawings.",
+    description: "A Java Android drawing app with freehand drawing, a color picker, adjustable stroke width, and an eraser. Add images and movable, editable text boxes, clear the canvas, and export the finished composition as a PNG to Downloads.",
     technologies: ["Android", "Java", "XML"]
   },
   {
-    github: "https://github.com/harshadkadam4/Shiv_Krupa_Android",
-    title: "Shiv Krupa Android",
-    description: "An Android application project. Visit the repository for implementation details.",
-    technologies: ["Android"]
+    title: "Finance Management Application",
+    description: "Developed an Android-based finance management application to efficiently maintain financial records. Integrated SQLite for persistent local storage and retrieval, designed user-friendly XML interfaces connected to Java application logic, and implemented CRUD operations to manage organized transaction data.",
+    technologies: ["Android", "Java", "XML", "SQLite"],
   },
   {
-    github: "https://github.com/harshadkadam4/Swami_Mess_Android_App",
     title: "Mess Attendance App",
-    description: "An app for managing mess attendance by adding and removing names, with records stored in Firebase Realtime Database.",
+    description: "A Firebase-backed mess attendance app with account registration and login. Add names to separate lists for people coming or not coming today, view live attendance updates, and remove entries.",
     technologies: ["Android", "Java", "Firebase Realtime Database"]
   },
   {
-    github: "https://github.com/harshadkadam4/OJT_WORK",
     title: "JSON Data Extractor Tool",
-    description: "A Python utility that processes cricket match JSON files and imports extracted data into SQLite, automating file handling and database insertion.",
+    description: "A Python utility that imports IPL match JSON data into a relational SQLite database, storing match details, teams, venues, officials, players, ball-by-ball innings, extras, and wickets.",
     technologies: ["Python", "SQLite", "JSON"]
   }
 ];
@@ -55,15 +50,9 @@ const Projects = () => {
             className="rounded-2xl border border-gray-700 bg-[#111827] p-6 shadow-md transition-transform duration-300 hover:scale-[1.02] hover:shadow-lg"
           >
             <div className="flex flex-col gap-4">
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 text-2xl font-semibold text-white hover:text-blue-400"
-              >
-                <FaGithub className="text-xl text-gray-400 hover:text-white" />
+              <h2 className="text-2xl font-semibold text-white">
                 {project.title}
-              </a>
+              </h2>
               <p className="text-sm text-gray-400 md:text-base">{project.description}</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {project.technologies.map((technology) => (

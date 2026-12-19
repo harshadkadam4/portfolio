@@ -26,8 +26,6 @@ const Hero = () => {
         <p className="text-pretty text-center text-sm text-gray-300 md:text-base">
           Software Engineer with 1.5+ years of experience building backend services, desktop applications, and cross-platform software. Hands-on with Python, TypeScript, Node.js, NestJS, AWS, Docker, and WebAssembly, with experience in feature development, API integration, build automation, and complex workflow troubleshooting.
         </p>
-        <p className="text-center text-sm text-gray-400">Pune, Maharashtra</p>
-
         </motion.div>
       </div>
     </div>
